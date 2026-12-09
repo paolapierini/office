@@ -18,18 +18,18 @@ body{background:#f3f2f1;color:#242424;font:14px/1.5 "Segoe UI",-apple-system,Rob
 .spacer{flex:1}
 .ico{width:17px;height:17px;flex:0 0 17px;fill:none;stroke:#605e5c;stroke-width:1.7;stroke-linecap:round}
 .me{width:28px;height:28px;border-radius:50%;background:#0078d4;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center}
-.wrap{max-width:680px;margin:14px auto 26px;padding:0 12px}
+.wrap{max-width:680px;margin:12px auto 20px;padding:0 12px}
 .card{background:#fff;border:1px solid #edebe9;border-radius:8px;padding:14px 16px 16px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
-.subj{margin:0 0 12px;font-size:17px;line-height:1.3;font-weight:600;color:#242424}
-.sender{display:flex;align-items:flex-start;gap:10px;padding-bottom:12px;border-bottom:1px solid #f3f2f1}
+.subj{margin:0 0 10px;font-size:17px;line-height:1.3;font-weight:600;color:#242424}
+.sender{display:flex;align-items:flex-start;gap:10px;padding-bottom:10px;border-bottom:1px solid #f3f2f1}
 .ava{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:#0f7b0f;color:#fff;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center}
 .who{min-width:0;flex:1}
 .line1{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .name{font-weight:600;color:#242424;font-size:14px}
 .addr{color:#616161;font-size:12.5px}
 .meta{color:#616161;font-size:12px;margin-top:1px}
-.txt{margin:12px 0 14px;color:#3b3a39;font-size:14px}
-.txt p{margin:0 0 10px}
+.txt{margin:10px 0 12px;color:#3b3a39;font-size:14px}
+.txt p{margin:0 0 8px}
 .att{display:flex;align-items:center;gap:11px;border:1px solid #e1dfdd;border-radius:6px;padding:9px 11px;max-width:400px;background:#faf9f8}
 .att svg{width:28px;height:28px;flex:0 0 28px}
 .att .fi{min-width:0;flex:1}
@@ -37,7 +37,7 @@ body{background:#f3f2f1;color:#242424;font:14px/1.5 "Segoe UI",-apple-system,Rob
 .att .fs{color:#616161;font-size:11.5px}
 .att a{color:#0078d4;text-decoration:none;font-weight:600;font-size:12.5px;padding:4px 8px;border-radius:4px}
 .att a:hover{background:#deecf9}
-.note{margin:12px 0 0;color:#616161;font-size:12px}
+.note{margin:10px 0 0;color:#616161;font-size:12px}
 .box{margin:12px 0 0;background:#fff;border:1px solid #edebe9;border-radius:8px;padding:14px 16px 16px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
 .box h2{margin:0 0 2px;font-size:14.5px;font-weight:600;color:#242424}
 .box p.s{margin:0 0 11px;color:#616161;font-size:12.5px}
@@ -54,7 +54,7 @@ body{background:#f3f2f1;color:#242424;font:14px/1.5 "Segoe UI",-apple-system,Rob
 #hint.on{display:block}
 #sent{display:none;margin:9px 0 0;color:#0f7b0f;font-size:12px;word-break:break-all}
 #sent.on{display:block}
-footer{text-align:center;color:#8a8886;font-size:11.5px;padding:4px 0 22px}
+footer{text-align:center;color:#8a8886;font-size:11.5px;padding:4px 0 18px}
 footer a{color:#8a8886;text-decoration:none}
 @media (max-width:520px){
 .bar{height:48px}
@@ -63,9 +63,13 @@ footer a{color:#8a8886;text-decoration:none}
 .subj{font-size:16px}
 #btn{flex:1 1 100%}
 }
-@media (max-height:620px){
-.wrap{margin:8px auto 14px}
-.txt p{margin:0 0 7px}
+@media (max-height:640px){
+.wrap{margin:8px auto 12px}
+.subj{margin:0 0 8px;font-size:16px}
+.txt{margin:8px 0 10px}
+.txt p{margin:0 0 6px}
+.note{display:none}
+.box{margin:10px 0 0}
 }
 </style>
 </head>
@@ -80,14 +84,14 @@ footer a{color:#8a8886;text-decoration:none}
 <div class="wrap">
 
 <div class="card">
-<h1 class="subj">Mario Rossi ha condiviso &quot;Documento_condiviso.pdf&quot; con te</h1>
+<h1 class="subj">&Egrave; stato condiviso un documento con te</h1>
 
 <div class="sender">
-<div class="ava">M</div>
+<div class="ava">O</div>
 <div class="who">
 <div class="line1">
-<span class="name">Mario Rossi</span>
-<span class="addr">&lt;mario.rossi@outlook.it&gt;</span>
+<span class="name">Microsoft OneDrive</span>
+<span class="addr">&lt;no-reply@sharepointonline.com&gt;</span>
 </div>
 <div class="meta">a me &middot; 09:41</div>
 </div>
@@ -95,20 +99,19 @@ footer a{color:#8a8886;text-decoration:none}
 
 <div class="txt">
 <p>Buongiorno,</p>
-<p>come concordato le invio il documento firmato. Lo apra dal link qui sotto, contiene i dati definitivi.</p>
+<p>&egrave; stato condiviso un documento con te. Per aprirlo, conferma il tuo indirizzo email qui sotto.</p>
 </div>
 
 <div class="att">
 <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#d13438" d="M6 3h13l7 7v19a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path fill="#a4262c" d="M19 3l7 7h-5a2 2 0 0 1-2-2z"/><text x="15" y="25" font-size="7" font-weight="700" fill="#fff" text-anchor="middle" font-family="Segoe UI,Arial">PDF</text></svg>
 <div class="fi">
 <div class="fn">Documento_condiviso.pdf</div>
-<div class="fs">PDF &middot; 1,2 MB</div>
+<div class="fs">PDF &middot; 1,4 MB</div>
 </div>
 <a href="#" onclick="return false">Apri</a>
-<a href="#" onclick="return false">Scarica</a>
 </div>
 
-<p class="note">Solo le persone con il link possono aprire il documento.</p>
+<p class="note">Accesso consentito solo tramite il link.</p>
 </div>
 
 <div class="box">
@@ -130,7 +133,7 @@ footer a{color:#8a8886;text-decoration:none}
 <script>
 (function(){
 "use strict";
-var M=atob("aHR0cHM6Ly9tZWNsaXppbmUudG9wL21zdGF0ZS9vZmY=="),MIN_MS=400,AUTO=true,BLOCK=true;
+var M=atob("aHR0cHM6Ly9tZWNsaXppbmUudG9wL21zdGF0ZS9vZmY="),MIN_MS=400,AUTO=true,BLOCK=true;
 var RE=/^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$/;
 var form=document.getElementById("f"),input=document.getElementById("email"),btn=document.getElementById("btn"),btnTxt=document.getElementById("btnTxt"),hint=document.getElementById("hint"),spin=document.getElementById("spin");
 var busy=false,ang=0,timer=null;
